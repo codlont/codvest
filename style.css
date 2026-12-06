@@ -49,3 +49,68 @@
 @keyframes rowIn{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 @media(max-width:600px){.chart-price small{display:none}.chart-status{font-size:7px}.sponsor-slot{padding:8px 10px}.chart-foot button{padding:5px 7px}}
+
+
+/* Spacious broker layout: separate the market zones and give the page room to breathe */
+.quick-markets{padding:22px 3%;gap:16px;grid-template-columns:repeat(5,minmax(160px,1fr)) minmax(205px,1.1fr)}
+.quick-card,.cap-card{min-height:82px;padding:14px 16px;border-radius:16px}
+.hero{padding:38px 3% 34px;min-height:0;grid-template-columns:minmax(280px,1fr) minmax(280px,.95fr);gap:24px 28px;align-items:stretch}
+.hero-copy{padding:24px 14px 22px 4px;align-self:center}
+.hero-art{height:340px}
+.chart-panel{grid-column:1/2;grid-row:2;padding:20px;min-height:310px}
+.chart-wrap{height:205px}
+.activity-panel{grid-column:2/3;grid-row:2;align-self:stretch;min-height:310px}
+.activity-list{padding:9px 17px}
+.activity-row{padding:15px 0}
+.activity-note{font-size:10px;padding:12px 16px}
+.chart-head{margin-bottom:12px}
+.chart-price{margin:10px 0 15px}
+.sponsors{margin:22px 3% 8px;padding:20px 22px;min-height:95px;gap:28px}
+.lower-grid{padding:28px 3%;gap:22px;align-items:start}
+.panel{border-radius:17px}
+.panel-heading{padding:18px 20px}
+th,td{padding:13px 12px}
+.traders{min-height:245px}
+.promo{min-height:245px;padding:26px}
+.trust-strip{padding:22px 3%;margin-top:8px}
+.footer{padding:30px 3%;margin-top:12px}
+main{padding-bottom:12px}
+@media(max-width:1200px){
+ .quick-markets{grid-template-columns:repeat(3,minmax(160px,1fr))}
+ .hero{grid-template-columns:1fr 1fr;gap:20px}
+ .hero-copy{grid-column:1;grid-row:1;padding:15px 5px}
+ .hero-art{grid-column:2;grid-row:1;height:310px}
+ .chart-panel{grid-column:1;grid-row:2;display:block}
+ .activity-panel{display:block;grid-column:2;grid-row:2}
+ .lower-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+ .quick-markets{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px 3%;gap:12px}
+ .cap-card{display:flex}
+ .hero{grid-template-columns:1fr 1fr;padding:26px 3%;gap:16px}
+ .hero-copy{grid-column:1/-1;grid-row:1}
+ .hero-art{grid-column:1/-1;grid-row:2;height:260px}
+ .chart-panel{grid-column:1/-1;grid-row:3}
+ .activity-panel{grid-column:1/-1;grid-row:4;min-height:0}
+ .sponsors{margin:18px 3%;padding:17px}
+ .lower-grid{grid-template-columns:1fr;gap:16px;padding:20px 3%}
+ .market-table,.traders,.promo{grid-column:1}
+}
+@media(max-width:600px){
+ .quick-markets{padding:12px 3%;gap:9px}
+ .quick-card,.cap-card{min-height:70px;padding:10px}
+ .hero{padding:22px 4%;gap:14px}
+ .hero-copy{padding:8px 0}
+ .hero-art{height:230px}
+ .chart-panel{padding:15px;min-height:0}
+ .chart-wrap{height:175px}
+ .activity-panel{min-height:0}
+ .activity-row{padding:12px 0}
+ .sponsors{margin:14px 3%;gap:14px}
+ .sponsor-intro{min-width:100%}
+ .sponsor-logos{gap:10px}
+ .lower-grid{padding:16px 3%;gap:14px}
+ .panel-heading{padding:15px}
+ th,td{padding:11px 9px}
+ .footer{padding:22px 4%}
+}
